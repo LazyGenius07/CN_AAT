@@ -1,0 +1,11 @@
+# Running the c programs 
+Type 
+- cd c
+-  .\server.exe 5000 
+- .\client.exe 127.0.0.2 5000
+
+# Running the python program 
+Type 
+- cd python
+- python3 server.py
+- python3 client.py 127.0.0.21 5000
